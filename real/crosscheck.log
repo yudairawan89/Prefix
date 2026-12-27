@@ -1,0 +1,34 @@
+segment
+Womens E-Mail    21387
+Mens E-Mail      21307
+No E-Mail        21306
+Name: count, dtype: int64
+19200 120 endpoints, maximum difference 2.1600499167107046e-12
+Pooled 0.1                        C            V
+method                               
+Event         588.862971  1478.925435
+Grid          397.083214   966.393957
+Raw0.25       315.342864   820.019760
+Residual0.25  310.942548   683.105245
+ResidualGrid  392.682898   844.595969
+Pooled 0.05                        C           V
+method                              
+Event         477.879034  987.972966
+Grid          378.158122  742.918380
+Residual0.25  292.431245  461.523596
+Pooled 0.2                        C            V
+method                               
+Event         632.795719  1932.718628
+Grid          405.494366  1143.133387
+Residual0.25  319.633074   849.794702
+Mens E-Mail 0.1                        C            V
+method                               
+Event         733.736539  1680.980650
+Grid          490.076645  1064.823326
+Residual0.25  387.710556   747.296954
+Womens E-Mail 0.1                        C            V
+method                               
+Event         616.072518  1506.665969
+Grid          375.967217   978.107149
+Residual0.25  292.805625   697.499330
+4193878 120 endpoints, maximum difference 1.1123546528324368e-11

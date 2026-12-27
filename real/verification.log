@@ -1,0 +1,13 @@
+Criteo C Grid 30 narrower. Reduction in medians (%) 20.949835753867283
+Criteo C Event 30 narrower. Reduction in medians (%) 55.791802709356794
+Criteo V Grid 30 narrower. Reduction in medians (%) 38.87149844805066
+Criteo V Event 30 narrower. Reduction in medians (%) 62.390054245308455
+Hillstrom C Grid 30 narrower. Reduction in medians (%) 21.693353845019768
+Hillstrom C Event 30 narrower. Reduction in medians (%) 47.196111372204186
+Hillstrom V Grid 30 narrower. Reduction in medians (%) 29.31399865741142
+Hillstrom V Event 30 narrower. Reduction in medians (%) 53.810704105348385
+learner checks C Grid 450 narrower. Reduction in medians (%) 21.440454460404514
+learner checks C Event 450 narrower. Reduction in medians (%) 53.23773218879539
+learner checks V Grid 450 narrower. Reduction in medians (%) 38.761469789488544
+learner checks V Event 450 narrower. Reduction in medians (%) 61.09810838843326
+All paired checks passed, including 1,800 external training and validation rounds.

@@ -1,0 +1,19 @@
+arm,split,treatment,records,conversions,visits
+Pooled,train,0,10551,55,1110
+Pooled,val,0,4330,27,480
+Pooled,test,0,6425,40,672
+Pooled,train,1,21449,236,3604
+Pooled,val,1,8470,84,1408
+Pooled,test,1,12775,136,2120
+Mens E-Mail,train,0,10551,55,1110
+Mens E-Mail,val,0,4330,27,480
+Mens E-Mail,test,0,6425,40,672
+Mens E-Mail,train,1,10697,139,1969
+Mens E-Mail,val,1,4213,41,768
+Mens E-Mail,test,1,6397,87,1157
+Womens E-Mail,train,0,10551,55,1110
+Womens E-Mail,val,0,4330,27,480
+Womens E-Mail,test,0,6425,40,672
+Womens E-Mail,train,1,10752,97,1635
+Womens E-Mail,val,1,4257,43,640
+Womens E-Mail,test,1,6378,49,963
