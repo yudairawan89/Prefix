@@ -1,0 +1,49 @@
+number	status	year	doi	article
+1	original	2023	10.1111/jems.12513	Inferno: A guide to field experiments in online display advertising
+2	original	2024	10.1016/j.ijresmar.2023.08.004	Overwhelming targeting options: Selecting audience segments for online advertising
+3	original	2026	10.1016/j.ijresmar.2025.07.004	Personalization and targeting: how to experiment, learn & optimize
+4	original	2024	10.1007/s11129-023-09278-5	Heterogeneous treatment effects and optimal targeting policy evaluation
+5	original	2026	10.1007/s10791-026-10251-5	A decision-oriented empirical comparison of predictive and uplift-based scoring under budget constraints
+6	original	2025	10.1080/01621459.2024.2393466	Evaluating Treatment Prioritization Rules via Rank-Weighted Average Treatment Effects
+7	original	2025	10.1080/10618600.2024.2418820	Qini Curves for Multi-Armed Treatment Rules
+8	original	2026	10.1016/j.jspi.2026.106393	Risk-aware product decisions in A/B tests with multiple metrics
+9	original	2024	10.1016/j.ejor.2023.09.018	Improving uplift model evaluation on randomized controlled trial data
+10	original	2024	10.1016/j.neucom.2024.127741	Quantifying uncertainty of uplift: Trees and T-learners
+11	original	2024	10.1016/j.jeconom.2022.06.013	Inference on the best policies with many covariates
+12	original	2025	10.1007/s10994-024-06632-w	Post-selection confidence bounds for prediction performance
+13	original	2023	10.1108/ejm-03-2022-0240	Field experiments in marketing research: a systematic methodological review
+14	added	2025	10.1016/j.jeconom.2024.105945	Machine learning who to nudge: Causal vs predictive targeting in a field experiment on student financial aid renewal
+15	added	2025	10.1080/01621459.2024.2435655	Inferring Causal Effect of a Digital Communication Strategy under a Latent Sequential Ignorability Assumption and Treatment Noncompliance
+16	added	2025	10.1093/jrsssb/qkae099	On the role of surrogates in the efficient estimation of treatment effects with limited outcome data
+17	original	2024	10.1007/s10488-023-01303-9	A Tutorial Introduction to Heterogeneous Treatment Effect Estimation with Meta-learners
+18	original	2023	10.1093/aje/kwad043	Practical Guide to Honest Causal Forests for Identifying Heterogeneous Treatment Effects
+19	original	2024	10.1007/s10618-024-01042-x	Uplift modeling with quasi-loss-functions
+20	original	2024	10.1016/j.ejor.2024.03.024	Propensity score oversampling and matching for uplift modeling
+21	original	2025	10.1016/j.ejor.2025.02.030	Heteroscedasticity-aware stratified sampling to improve uplift modeling
+22	added	2025	10.1093/jrsssb/qkaf006	Adaptive experiments toward learning treatment effect heterogeneity
+23	added	2025	10.1093/jrsssb/qkae084	A nonparametric framework for treatment effect modifier discovery in high dimensions
+24	added	2025	10.1093/jrsssb/qkae083	Isotonic subgroup selection
+25	original	2023	10.1111/insr.12536	Optimal Treatment Regimes: A Review and Empirical Comparison
+26	original	2024	10.1093/jrsssb/qkad141	Optimal individualized treatment rule for combination treatments under budget constraints
+27	original	2026	10.1016/j.ejor.2025.10.025	Uplift modeling with continuous treatments: A predict-then-optimize approach
+28	original	2026	10.1016/j.jeconom.2025.106169	Empirical welfare maximization with constraints
+29	original	2026	10.1016/j.jeconom.2026.106217	Statistical inference of optimal allocations I: Regularities and their implications
+30	added	2024	10.1080/01621459.2023.2300507	Policy Learning with Asymmetric Counterfactual Utilities
+31	added	2025	10.1016/j.jeconom.2025.105998	Regret analysis in threshold policy design
+32	added	2025	10.1016/j.jeconom.2025.106117	Shrinkage methods for treatment choice
+33	added	2026	10.1080/01621459.2025.2552514	Policy Learning with Distributional Welfare
+34	original	2026	10.3758/s13428-026-02999-x	A review and evaluation of doubly robust approaches for estimating average treatment effects
+35	original	2025	10.1093/biomtc/ujaf054	Double robust variance estimation with parametric working models
+36	original	2025	10.1093/jrsssa/qnae043	Re-weighting the randomized controlled trial for generalization: finite-sample error and variable selection
+37	original	2025	10.1093/restud/rdae041	Policy Targeting under Network Interference
+38	added	2024	10.1093/jrsssb/qkae034	Model-assisted sensitivity analysis for treatment effects under unmeasured confounding via regularized calibrated estimation
+39	added	2025	10.1080/01621459.2024.2335588	Doubly-Valid/Doubly-Sharp Sensitivity Analysis for Causal Inference with Unmeasured Confounding
+40	added	2026	10.1093/jrsssb/qkaf073	Multiple randomization designs: estimation and inference with interference
+41	added	2024	10.1093/jrsssb/qkad136	Policy evaluation for temporal and/or spatial dependent experiments
+42	original	2024	10.1093/restud/rdad006	Inference for Ranks with Applications to Mobility across Neighbourhoods and Academic Achievement across Countries
+43	original	2024	10.1093/jrsssb/qkad137	Simultaneous directional inference
+44	added	2025	10.1093/jrsssb/qkaf024	Improving the false coverage rate adjusted confidence intervals
+45	added	2024	10.1093/jrsssb/qkae011	Safe testing
+46	added	2025	10.1093/jrsssb/qkaf014	Sequential Monte Carlo testing by betting
+48	original	2024	10.1093/jrsssb/qkad009	Estimating means of bounded random variables by betting
+49	original	2024	10.1097/ede.0000000000001782	Don’t Let Your Analysis Go to Seed: On the Impact of Random Seed on Machine Learning-based Causal Inference

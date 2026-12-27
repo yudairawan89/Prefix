@@ -1,0 +1,8 @@
+xgboost-cpu==3.5.0
+catboost==1.2.10
+six==1.17.0
+graphviz==0.21
+econml==0.17.1
+sparse==0.19.3
+numba==0.68.1
+llvmlite==0.50.0
