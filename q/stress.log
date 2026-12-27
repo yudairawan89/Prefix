@@ -1,0 +1,25 @@
+overlap train 684398 kept 3332014
+unshared                       C           V  decision
+method                                       
+Event         60.844306  155.052197         0
+Grid          33.997846   95.407263         0
+Mixture       30.648268   84.868414         0
+Opposite      28.182945   77.238367         0
+Prefix        25.628567   56.157986         0
+Residual0.25  26.847103   58.250148         0
+large                       C           V  decision
+method                                       
+Event         50.042902  143.643046         0
+Grid          28.122246   86.242261       -22
+Mixture       25.402087   76.101505       -30
+Opposite      23.275844   69.078545       -30
+Prefix        21.292228   53.077952       -30
+Residual0.25  22.327646   55.417548       -29
+largeRange                       C           V  decision
+method                                       
+Event         99.437970  545.498703         0
+Grid          78.133998  487.654779         0
+Mixture       74.329281  477.704431         0
+Opposite      96.297156  521.003230         0
+Prefix        71.797509  468.972723         0
+Residual0.25  98.022531  524.369459         0

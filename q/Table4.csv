@@ -1,0 +1,6 @@
+Ranker,Grid C,New C,Grid V,New V,Ruled out
+CatBoost,25.22,18.78,82.44,49.17,24/90
+Causal forest,24.65,18.25,81.94,49.23,1/90
+LightGBM,27.85,20.90,85.71,50.51,34/90
+Random forest,25.92,19.39,87.29,49.95,3/90
+XGBoost,26.56,20.17,87.69,50.79,38/90

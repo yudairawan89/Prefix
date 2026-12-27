@@ -1,0 +1,8 @@
+status
+Active    50
+Name: count, dtype: int64 24 44
+Empty DataFrame
+Columns: [source_no, doi, article, journal, print_year, title_match, year_match, scopus_id, source_title, issn, eissn, status, coverage, discontinued]
+Index: []
+(21933, 'Decision Support Systems', '01679236', None, 'Active', '1985-2026', None)
+sha f42a7a28e6ad50c0cd49a5020bd8024d9abb289a753b95ca7048069d92fddb0c

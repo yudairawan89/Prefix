@@ -1,0 +1,906 @@
+TY  - JOUR
+ID  - ITEM-1
+AU  - Johnson, Garrett A.
+TI  - Inferno: A guide to field experiments in online display advertising
+JO  - Journal of Economics & Management Strategy
+PY  - 2023
+VL  - 32
+IS  - 3
+DO  - 10.1111/jems.12513
+SN  - 1058-6407
+SP  - 469
+EP  - 490
+UR  - https://doi.org/10.1111/jems.12513
+ER  - 
+
+TY  - JOUR
+ID  - ITEM-2
+AU  - Ahmadi, Iman
+AU  - Abou Nabout, Nadia
+AU  - Skiera, Bernd
+AU  - Maleki, Elham
+AU  - Fladenhofer, Johannes
+TI  - Overwhelming targeting options: Selecting audience segments for online advertising
+JO  - International Journal of Research in Marketing
+PY  - 2024
+VL  - 41
+IS  - 1
+DO  - 10.1016/j.ijresmar.2023.08.004
+SN  - 0167-8116
+SP  - 24
+EP  - 40
+UR  - https://doi.org/10.1016/j.ijresmar.2023.08.004
+ER  - 
+
+TY  - JOUR
+ID  - ITEM-3
+AU  - Lemmens, Aurélie
+AU  - Roos, Jason M.T.
+AU  - Gabel, Sebastian
+AU  - Ascarza, Eva
+AU  - Bruno, Hernán A.
+AU  - Gordon, Brett R.
+AU  - Israeli, Ayelet
+AU  - McDonnell Feit, Elea
+AU  - Mela, Carl F.
+AU  - Netzer, Oded
+TI  - Personalization and targeting: how to experiment, learn & optimize
+JO  - International Journal of Research in Marketing
+PY  - 2026
+VL  - 43
+IS  - 2
+DO  - 10.1016/j.ijresmar.2025.07.004
+SN  - 0167-8116
+SP  - 537
+EP  - 559
+UR  - https://doi.org/10.1016/j.ijresmar.2025.07.004
+ER  - 
+
+TY  - JOUR
+ID  - ITEM-4
+AU  - Hitsch, Günter J.
+AU  - Misra, Sanjog
+AU  - Zhang, Walter W.
+TI  - Heterogeneous treatment effects and optimal targeting policy evaluation
+JO  - Quantitative Marketing and Economics
+PY  - 2024
+VL  - 22
+IS  - 2
+DO  - 10.1007/s11129-023-09278-5
+SN  - 1570-7156
+SP  - 115
+EP  - 168
+UR  - https://doi.org/10.1007/s11129-023-09278-5
+ER  - 
+
+TY  - JOUR
+ID  - ITEM-5
+AU  - Jiang, Jianqing
+AU  - Abdul Hamid, Nor Asilah Wati
+AU  - Yap, Ng Keng
+AU  - Chong, Choo Wei
+TI  - A decision-oriented empirical comparison of predictive and uplift-based scoring under budget constraints
+JO  - Discover Computing
+PY  - 2026
+VL  - 29
+IS  - 1
+DO  - 10.1007/s10791-026-10251-5
+SN  - 2948-2992
+SP  - 343
+UR  - https://doi.org/10.1007/s10791-026-10251-5
+ER  - 
+
+TY  - JOUR
+ID  - ITEM-6
+AU  - Yadlowsky, Steve
+AU  - Fleming, Scott
+AU  - Shah, Nigam
+AU  - Brunskill, Emma
+AU  - Wager, Stefan
+TI  - Evaluating Treatment Prioritization Rules via Rank-Weighted Average Treatment Effects
+JO  - Journal of the American Statistical Association
+PY  - 2025
+VL  - 120
+IS  - 549
+DO  - 10.1080/01621459.2024.2393466
+SN  - 0162-1459
+SP  - 38
+EP  - 51
+UR  - https://doi.org/10.1080/01621459.2024.2393466
+ER  - 
+
+TY  - JOUR
+ID  - ITEM-7
+AU  - Sverdrup, Erik
+AU  - Wu, Han
+AU  - Athey, Susan
+AU  - Wager, Stefan
+TI  - Qini Curves for Multi-Armed Treatment Rules
+JO  - Journal of Computational and Graphical Statistics
+PY  - 2025
+VL  - 34
+IS  - 3
+DO  - 10.1080/10618600.2024.2418820
+SN  - 1061-8600
+SP  - 948
+EP  - 960
+UR  - https://doi.org/10.1080/10618600.2024.2418820
+ER  - 
+
+TY  - JOUR
+ID  - ITEM-8
+AU  - Schultzberg, Mårten
+AU  - Ankargren, Sebastian
+AU  - Frånberg, Mattias
+TI  - Risk-aware product decisions in A/B tests with multiple metrics
+JO  - Journal of Statistical Planning and Inference
+PY  - 2026
+VL  - 245
+DO  - 10.1016/j.jspi.2026.106393
+SN  - 0378-3758
+SP  - 106393
+UR  - https://doi.org/10.1016/j.jspi.2026.106393
+ER  - 
+
+TY  - JOUR
+ID  - ITEM-9
+AU  - Bokelmann, Björn
+AU  - Lessmann, Stefan
+TI  - Improving uplift model evaluation on randomized controlled trial data
+JO  - European Journal of Operational Research
+PY  - 2024
+VL  - 313
+IS  - 2
+DO  - 10.1016/j.ejor.2023.09.018
+SN  - 0377-2217
+SP  - 691
+EP  - 707
+UR  - https://doi.org/10.1016/j.ejor.2023.09.018
+ER  - 
+
+TY  - JOUR
+ID  - ITEM-10
+AU  - Nyberg, Otto
+AU  - Klami, Arto
+TI  - Quantifying uncertainty of uplift: Trees and T-learners
+JO  - Neurocomputing
+PY  - 2024
+VL  - 590
+DO  - 10.1016/j.neucom.2024.127741
+SN  - 0925-2312
+SP  - 127741
+UR  - https://doi.org/10.1016/j.neucom.2024.127741
+ER  - 
+
+TY  - JOUR
+ID  - ITEM-11
+AU  - Wei, Waverly
+AU  - Zhou, Yuqing
+AU  - Zheng, Zeyu
+AU  - Wang, Jingshen
+TI  - Inference on the best policies with many covariates
+JO  - Journal of Econometrics
+PY  - 2024
+VL  - 239
+IS  - 2
+DO  - 10.1016/j.jeconom.2022.06.013
+SN  - 0304-4076
+SP  - 105460
+UR  - https://doi.org/10.1016/j.jeconom.2022.06.013
+ER  - 
+
+TY  - JOUR
+ID  - ITEM-12
+AU  - Rink, Pascal
+AU  - Brannath, Werner
+TI  - Post-selection confidence bounds for prediction performance
+JO  - Machine Learning
+PY  - 2025
+VL  - 114
+IS  - 3
+DO  - 10.1007/s10994-024-06632-w
+SN  - 0885-6125
+SP  - 82
+UR  - https://doi.org/10.1007/s10994-024-06632-w
+ER  - 
+
+TY  - JOUR
+ID  - ITEM-13
+AU  - Malodia, Suresh
+AU  - Dhir, Amandeep
+AU  - Hasni, Muhammad Junaid Shahid
+AU  - Srivastava, Shalini
+TI  - Field experiments in marketing research: a systematic methodological review
+JO  - European Journal of Marketing
+PY  - 2023
+VL  - 57
+IS  - 7
+DO  - 10.1108/ejm-03-2022-0240
+SN  - 0309-0566
+SP  - 1939
+EP  - 1965
+UR  - https://doi.org/10.1108/ejm-03-2022-0240
+ER  - 
+
+TY  - JOUR
+ID  - ITEM-14
+AU  - Athey, Susan
+AU  - Keleher, Niall
+AU  - Spiess, Jann
+TI  - Machine learning who to nudge: Causal vs predictive targeting in a field experiment on student financial aid renewal
+JO  - Journal of Econometrics
+PY  - 2025
+VL  - 249
+DO  - 10.1016/j.jeconom.2024.105945
+SN  - 0304-4076
+SP  - 105945
+UR  - https://doi.org/10.1016/j.jeconom.2024.105945
+ER  - 
+
+TY  - JOUR
+ID  - ITEM-15
+AU  - Ohnishi, Yuki
+AU  - Karmakar, Bikram
+AU  - Kar, Wreetabrata
+TI  - Inferring Causal Effect of a Digital Communication Strategy under a Latent Sequential Ignorability Assumption and Treatment Noncompliance
+JO  - Journal of the American Statistical Association
+PY  - 2025
+VL  - 120
+IS  - 550
+DO  - 10.1080/01621459.2024.2435655
+SN  - 0162-1459
+SP  - 685
+EP  - 697
+UR  - https://doi.org/10.1080/01621459.2024.2435655
+ER  - 
+
+TY  - JOUR
+ID  - ITEM-16
+AU  - Kallus, Nathan
+AU  - Mao, Xiaojie
+TI  - On the role of surrogates in the efficient estimation of treatment effects with limited outcome data
+JO  - Journal of the Royal Statistical Society Series B: Statistical Methodology
+PY  - 2025
+VL  - 87
+IS  - 2
+DO  - 10.1093/jrsssb/qkae099
+SN  - 1369-7412
+SP  - 480
+EP  - 509
+UR  - https://doi.org/10.1093/jrsssb/qkae099
+ER  - 
+
+TY  - JOUR
+ID  - ITEM-17
+AU  - Salditt, Marie
+AU  - Eckes, Theresa
+AU  - Nestler, Steffen
+TI  - A Tutorial Introduction to Heterogeneous Treatment Effect Estimation with Meta-learners
+JO  - Administration and Policy in Mental Health and Mental Health Services Research
+PY  - 2024
+VL  - 51
+IS  - 5
+DO  - 10.1007/s10488-023-01303-9
+SN  - 0894-587X
+SP  - 650
+EP  - 673
+UR  - https://doi.org/10.1007/s10488-023-01303-9
+ER  - 
+
+TY  - JOUR
+ID  - ITEM-18
+AU  - Jawadekar, Neal
+AU  - Kezios, Katrina
+AU  - Odden, Michelle C
+AU  - Stingone, Jeanette A
+AU  - Calonico, Sebastian
+AU  - Rudolph, Kara
+AU  - Zeki Al Hazzouri, Adina
+TI  - Practical Guide to Honest Causal Forests for Identifying Heterogeneous Treatment Effects
+JO  - American Journal of Epidemiology
+PY  - 2023
+VL  - 192
+IS  - 7
+DO  - 10.1093/aje/kwad043
+SN  - 0002-9262
+SP  - 1155
+EP  - 1165
+UR  - https://doi.org/10.1093/aje/kwad043
+ER  - 
+
+TY  - JOUR
+ID  - ITEM-19
+AU  - Hu, Jinping
+AU  - de Haan, Evert
+AU  - Skiera, Bernd
+TI  - Uplift modeling with quasi-loss-functions
+JO  - Data Mining and Knowledge Discovery
+PY  - 2024
+VL  - 38
+IS  - 4
+DO  - 10.1007/s10618-024-01042-x
+SN  - 1384-5810
+SP  - 2495
+EP  - 2519
+UR  - https://doi.org/10.1007/s10618-024-01042-x
+ER  - 
+
+TY  - JOUR
+ID  - ITEM-20
+AU  - Vairetti, Carla
+AU  - Gennaro, Franco
+AU  - Maldonado, Sebastián
+TI  - Propensity score oversampling and matching for uplift modeling
+JO  - European Journal of Operational Research
+PY  - 2024
+VL  - 316
+IS  - 3
+DO  - 10.1016/j.ejor.2024.03.024
+SN  - 0377-2217
+SP  - 1058
+EP  - 1069
+UR  - https://doi.org/10.1016/j.ejor.2024.03.024
+ER  - 
+
+TY  - JOUR
+ID  - ITEM-21
+AU  - Bokelmann, Björn
+AU  - Lessmann, Stefan
+TI  - Heteroscedasticity-aware stratified sampling to improve uplift modeling
+JO  - European Journal of Operational Research
+PY  - 2025
+VL  - 325
+IS  - 1
+DO  - 10.1016/j.ejor.2025.02.030
+SN  - 0377-2217
+SP  - 118
+EP  - 131
+UR  - https://doi.org/10.1016/j.ejor.2025.02.030
+ER  - 
+
+TY  - JOUR
+ID  - ITEM-22
+AU  - Wei, Waverly
+AU  - Ma, Xinwei
+AU  - Wang, Jingshen
+TI  - Adaptive experiments toward learning treatment effect heterogeneity
+JO  - Journal of the Royal Statistical Society Series B: Statistical Methodology
+PY  - 2025
+VL  - 87
+IS  - 4
+DO  - 10.1093/jrsssb/qkaf006
+SN  - 1369-7412
+SP  - 1055
+EP  - 1084
+UR  - https://doi.org/10.1093/jrsssb/qkaf006
+ER  - 
+
+TY  - JOUR
+ID  - ITEM-23
+AU  - Boileau, Philippe
+AU  - Leng, Ning
+AU  - Hejazi, Nima S
+AU  - van der Laan, Mark
+AU  - Dudoit, Sandrine
+TI  - A nonparametric framework for treatment effect modifier discovery in high dimensions
+JO  - Journal of the Royal Statistical Society Series B: Statistical Methodology
+PY  - 2025
+VL  - 87
+IS  - 1
+DO  - 10.1093/jrsssb/qkae084
+SN  - 1369-7412
+SP  - 157
+EP  - 185
+UR  - https://doi.org/10.1093/jrsssb/qkae084
+ER  - 
+
+TY  - JOUR
+ID  - ITEM-24
+AU  - Müller, Manuel M
+AU  - Reeve, Henry W J
+AU  - Cannings, Timothy I
+AU  - Samworth, Richard J
+TI  - Isotonic subgroup selection
+JO  - Journal of the Royal Statistical Society Series B: Statistical Methodology
+PY  - 2025
+VL  - 87
+IS  - 1
+DO  - 10.1093/jrsssb/qkae083
+SN  - 1369-7412
+SP  - 132
+EP  - 156
+UR  - https://doi.org/10.1093/jrsssb/qkae083
+ER  - 
+
+TY  - JOUR
+ID  - ITEM-25
+AU  - Li, Zhen
+AU  - Chen, Jie
+AU  - Laber, Eric
+AU  - Liu, Fang
+AU  - Baumgartner, Richard
+TI  - Optimal Treatment Regimes: A Review and Empirical Comparison
+JO  - International Statistical Review
+PY  - 2023
+VL  - 91
+IS  - 3
+DO  - 10.1111/insr.12536
+SN  - 0306-7734
+SP  - 427
+EP  - 463
+UR  - https://doi.org/10.1111/insr.12536
+ER  - 
+
+TY  - JOUR
+ID  - ITEM-26
+AU  - Xu, Qi
+AU  - Fu, Haoda
+AU  - Qu, Annie
+TI  - Optimal individualized treatment rule for combination treatments under budget constraints
+JO  - Journal of the Royal Statistical Society Series B: Statistical Methodology
+PY  - 2024
+VL  - 86
+IS  - 3
+DO  - 10.1093/jrsssb/qkad141
+SN  - 1369-7412
+SP  - 714
+EP  - 741
+UR  - https://doi.org/10.1093/jrsssb/qkad141
+ER  - 
+
+TY  - JOUR
+ID  - ITEM-27
+AU  - De Vos, Simon
+AU  - Bockel-Rickermann, Christopher
+AU  - Lessmann, Stefan
+AU  - Verbeke, Wouter
+TI  - Uplift modeling with continuous treatments: A predict-then-optimize approach
+JO  - European Journal of Operational Research
+PY  - 2026
+VL  - 330
+IS  - 1
+DO  - 10.1016/j.ejor.2025.10.025
+SN  - 0377-2217
+SP  - 230
+EP  - 244
+UR  - https://doi.org/10.1016/j.ejor.2025.10.025
+ER  - 
+
+TY  - JOUR
+ID  - ITEM-28
+AU  - Sun, Liyang
+TI  - Empirical welfare maximization with constraints
+JO  - Journal of Econometrics
+PY  - 2026
+VL  - 253
+DO  - 10.1016/j.jeconom.2025.106169
+SN  - 0304-4076
+SP  - 106169
+UR  - https://doi.org/10.1016/j.jeconom.2025.106169
+ER  - 
+
+TY  - JOUR
+ID  - ITEM-29
+AU  - Feng, Kai
+AU  - Hong, Han
+AU  - Nekipelov, Denis
+TI  - Statistical inference of optimal allocations I: Regularities and their implications
+JO  - Journal of Econometrics
+PY  - 2026
+VL  - 254
+DO  - 10.1016/j.jeconom.2026.106217
+SN  - 0304-4076
+SP  - 106217
+UR  - https://doi.org/10.1016/j.jeconom.2026.106217
+ER  - 
+
+TY  - JOUR
+ID  - ITEM-30
+AU  - Ben-Michael, Eli
+AU  - Imai, Kosuke
+AU  - Jiang, Zhichao
+TI  - Policy Learning with Asymmetric Counterfactual Utilities
+JO  - Journal of the American Statistical Association
+PY  - 2024
+VL  - 119
+IS  - 548
+DO  - 10.1080/01621459.2023.2300507
+SN  - 0162-1459
+SP  - 3045
+EP  - 3058
+UR  - https://doi.org/10.1080/01621459.2023.2300507
+ER  - 
+
+TY  - JOUR
+ID  - ITEM-31
+AU  - Crippa, Federico
+TI  - Regret analysis in threshold policy design
+JO  - Journal of Econometrics
+PY  - 2025
+VL  - 249
+DO  - 10.1016/j.jeconom.2025.105998
+SN  - 0304-4076
+SP  - 105998
+UR  - https://doi.org/10.1016/j.jeconom.2025.105998
+ER  - 
+
+TY  - JOUR
+ID  - ITEM-32
+AU  - Ishihara, Takuya
+AU  - Kurisu, Daisuke
+TI  - Shrinkage methods for treatment choice
+JO  - Journal of Econometrics
+PY  - 2025
+VL  - 252
+DO  - 10.1016/j.jeconom.2025.106117
+SN  - 0304-4076
+SP  - 106117
+UR  - https://doi.org/10.1016/j.jeconom.2025.106117
+ER  - 
+
+TY  - JOUR
+ID  - ITEM-33
+AU  - Cui, Yifan
+AU  - Han, Sukjin
+TI  - Policy Learning with Distributional Welfare
+JO  - Journal of the American Statistical Association
+PY  - 2026
+VL  - 121
+IS  - 554
+DO  - 10.1080/01621459.2025.2552514
+SN  - 0162-1459
+SP  - 1324
+EP  - 1335
+UR  - https://doi.org/10.1080/01621459.2025.2552514
+ER  - 
+
+TY  - JOUR
+ID  - ITEM-34
+AU  - Zhang, Jingyu
+AU  - Lüdtke, Oliver
+AU  - Robitzsch, Alexander
+TI  - A review and evaluation of doubly robust approaches for estimating average treatment effects
+JO  - Behavior Research Methods
+PY  - 2026
+VL  - 58
+IS  - 5
+DO  - 10.3758/s13428-026-02999-x
+SN  - 1554-3528
+SP  - 137
+UR  - https://doi.org/10.3758/s13428-026-02999-x
+ER  - 
+
+TY  - JOUR
+ID  - ITEM-35
+AU  - Shook-Sa, Bonnie E
+AU  - Zivich, Paul N
+AU  - Lee, Chanhwa
+AU  - Xue, Keyi
+AU  - Ross, Rachael K
+AU  - Edwards, Jessie K
+AU  - Stringer, Jeffrey S A
+AU  - Cole, Stephen R
+TI  - Double robust variance estimation with parametric working models
+JO  - Biometrics
+PY  - 2025
+VL  - 81
+IS  - 2
+DO  - 10.1093/biomtc/ujaf054
+SN  - 0006-341X
+SP  - ujaf054
+UR  - https://doi.org/10.1093/biomtc/ujaf054
+ER  - 
+
+TY  - JOUR
+ID  - ITEM-36
+AU  - Colnet, Bénédicte
+AU  - Josse, Julie
+AU  - Varoquaux, Gaël
+AU  - Scornet, Erwan
+TI  - Re-weighting the randomized controlled trial for generalization: finite-sample error and variable selection
+JO  - Journal of the Royal Statistical Society Series A: Statistics in Society
+PY  - 2025
+VL  - 188
+IS  - 2
+DO  - 10.1093/jrsssa/qnae043
+SN  - 0964-1998
+SP  - 345
+EP  - 372
+UR  - https://doi.org/10.1093/jrsssa/qnae043
+ER  - 
+
+TY  - JOUR
+ID  - ITEM-37
+AU  - Viviano, Davide
+TI  - Policy Targeting under Network Interference
+JO  - Review of Economic Studies
+PY  - 2025
+VL  - 92
+IS  - 2
+DO  - 10.1093/restud/rdae041
+SN  - 0034-6527
+SP  - 1257
+EP  - 1292
+UR  - https://doi.org/10.1093/restud/rdae041
+ER  - 
+
+TY  - JOUR
+ID  - ITEM-38
+AU  - Tan, Zhiqiang
+TI  - Model-assisted sensitivity analysis for treatment effects under unmeasured confounding via regularized calibrated estimation
+JO  - Journal of the Royal Statistical Society Series B: Statistical Methodology
+PY  - 2024
+VL  - 86
+IS  - 5
+DO  - 10.1093/jrsssb/qkae034
+SN  - 1369-7412
+SP  - 1339
+EP  - 1363
+UR  - https://doi.org/10.1093/jrsssb/qkae034
+ER  - 
+
+TY  - JOUR
+ID  - ITEM-39
+AU  - Dorn, Jacob
+AU  - Guo, Kevin
+AU  - Kallus, Nathan
+TI  - Doubly-Valid/Doubly-Sharp Sensitivity Analysis for Causal Inference with Unmeasured Confounding
+JO  - Journal of the American Statistical Association
+PY  - 2025
+VL  - 120
+IS  - 549
+DO  - 10.1080/01621459.2024.2335588
+SN  - 0162-1459
+SP  - 331
+EP  - 342
+UR  - https://doi.org/10.1080/01621459.2024.2335588
+ER  - 
+
+TY  - JOUR
+ID  - ITEM-40
+AU  - Masoero, Lorenzo
+AU  - Vijaykumar, Suhas
+AU  - Richardson, Thomas S
+AU  - McQueen, James
+AU  - Rosen, Ido
+AU  - Burdick, Brian
+AU  - Bajari, Pat
+AU  - Imbens, Guido
+TI  - Multiple randomization designs: estimation and inference with interference
+JO  - Journal of the Royal Statistical Society Series B: Statistical Methodology
+PY  - 2026
+VL  - 88
+IS  - 3
+DO  - 10.1093/jrsssb/qkaf073
+SN  - 1369-7412
+SP  - 958
+EP  - 977
+UR  - https://doi.org/10.1093/jrsssb/qkaf073
+ER  - 
+
+TY  - JOUR
+ID  - ITEM-41
+AU  - Luo, Shikai
+AU  - Yang, Ying
+AU  - Shi, Chengchun
+AU  - Yao, Fang
+AU  - Ye, Jieping
+AU  - Zhu, Hongtu
+TI  - Policy evaluation for temporal and/or spatial dependent experiments
+JO  - Journal of the Royal Statistical Society Series B: Statistical Methodology
+PY  - 2024
+VL  - 86
+IS  - 3
+DO  - 10.1093/jrsssb/qkad136
+SN  - 1369-7412
+SP  - 623
+EP  - 649
+UR  - https://doi.org/10.1093/jrsssb/qkad136
+ER  - 
+
+TY  - JOUR
+ID  - ITEM-42
+AU  - Mogstad, Magne
+AU  - Romano, Joseph P
+AU  - Shaikh, Azeem M
+AU  - Wilhelm, Daniel
+TI  - Inference for Ranks with Applications to Mobility across Neighbourhoods and Academic Achievement across Countries
+JO  - Review of Economic Studies
+PY  - 2024
+VL  - 91
+IS  - 1
+DO  - 10.1093/restud/rdad006
+SN  - 0034-6527
+SP  - 476
+EP  - 518
+UR  - https://doi.org/10.1093/restud/rdad006
+ER  - 
+
+TY  - JOUR
+ID  - ITEM-43
+AU  - Heller, Ruth
+AU  - Solari, Aldo
+TI  - Simultaneous directional inference
+JO  - Journal of the Royal Statistical Society Series B: Statistical Methodology
+PY  - 2024
+VL  - 86
+IS  - 3
+DO  - 10.1093/jrsssb/qkad137
+SN  - 1369-7412
+SP  - 650
+EP  - 670
+UR  - https://doi.org/10.1093/jrsssb/qkad137
+ER  - 
+
+TY  - JOUR
+ID  - ITEM-44
+AU  - Frostig, Tzviel
+AU  - Benjamini, Yoav
+TI  - Improving the false coverage rate adjusted confidence intervals
+JO  - Journal of the Royal Statistical Society Series B: Statistical Methodology
+PY  - 2025
+VL  - 87
+IS  - 5
+DO  - 10.1093/jrsssb/qkaf024
+SN  - 1369-7412
+SP  - 1404
+EP  - 1421
+UR  - https://doi.org/10.1093/jrsssb/qkaf024
+ER  - 
+
+TY  - JOUR
+ID  - ITEM-45
+AU  - Grünwald, Peter
+AU  - de Heide, Rianne
+AU  - Koolen, Wouter
+TI  - Safe testing
+JO  - Journal of the Royal Statistical Society Series B: Statistical Methodology
+PY  - 2024
+VL  - 86
+IS  - 5
+DO  - 10.1093/jrsssb/qkae011
+SN  - 1369-7412
+SP  - 1091
+EP  - 1128
+UR  - https://doi.org/10.1093/jrsssb/qkae011
+ER  - 
+
+TY  - JOUR
+ID  - ITEM-46
+AU  - Fischer, Lasse
+AU  - Ramdas, Aaditya
+TI  - Sequential Monte Carlo testing by betting
+JO  - Journal of the Royal Statistical Society Series B: Statistical Methodology
+PY  - 2025
+VL  - 87
+IS  - 4
+DO  - 10.1093/jrsssb/qkaf014
+SN  - 1369-7412
+SP  - 1200
+EP  - 1220
+UR  - https://doi.org/10.1093/jrsssb/qkaf014
+ER  - 
+
+TY  - JOUR
+ID  - ITEM-47
+AU  - Waudby-Smith, Ian
+AU  - Ramdas, Aaditya
+TI  - Estimating means of bounded random variables by betting
+JO  - Journal of the Royal Statistical Society Series B: Statistical Methodology
+PY  - 2024
+VL  - 86
+IS  - 1
+DO  - 10.1093/jrsssb/qkad009
+SN  - 1369-7412
+SP  - 1
+EP  - 27
+UR  - https://doi.org/10.1093/jrsssb/qkad009
+ER  - 
+
+TY  - JOUR
+ID  - ITEM-48
+AU  - Howard, Steven R.
+AU  - Ramdas, Aaditya
+AU  - McAuliffe, Jon
+AU  - Sekhon, Jasjeet
+TI  - Time-uniform, nonparametric, nonasymptotic confidence sequences
+JO  - The Annals of Statistics
+PY  - 2021
+VL  - 49
+IS  - 2
+DO  - 10.1214/20-aos1991
+SN  - 0090-5364
+SP  - 1055
+EP  - 1080
+UR  - https://doi.org/10.1214/20-aos1991
+ER  - 
+
+TY  - JOUR
+ID  - ITEM-49
+AU  - Waudby-Smith, Ian
+AU  - Wu, Lili
+AU  - Ramdas, Aaditya
+AU  - Karampatziakis, Nikos
+AU  - Mineiro, Paul
+TI  - Anytime-valid off-policy Inference for Contextual Bandits
+JO  - ACM / IMS Journal of Data Science
+PY  - 2024
+VL  - 1
+IS  - 3
+DO  - 10.1145/3643693
+SN  - 2831-3194
+SP  - 1
+EP  - 42
+UR  - https://doi.org/10.1145/3643693
+ER  - 
+
+TY  - ELEC
+ID  - ITEM-50
+AU  - Criteo
+TI  - Criteo Uplift Prediction Dataset, version 2.1
+T2  - Hugging Face
+Y2  - 2026/12/27
+UR  - https://huggingface.co/datasets/criteo/criteo-uplift
+ER  - 
+
+TY  - ELEC
+ID  - ITEM-51
+AU  - Hillstrom, Kevin
+TI  - The MineThatData E-Mail Analytics and Data Mining Challenge
+T2  - MineThatData
+PY  - 2008
+Y2  - 2026/12/27
+UR  - https://blog.minethatdata.com/2008/03/minethatdata-e-mail-analytics-and-data.html
+ER  - 
+
+TY  - ELEC
+ID  - ITEM-52
+AU  - scikit-uplift
+TI  - Hillstrom email marketing dataset
+T2  - scikit-uplift documentation
+Y2  - 2026/12/27
+UR  - https://www.uplift-modeling.com/en/latest/api/datasets/fetch_hillstrom.html
+ER  - 
+
+TY  - JOUR
+ID  - ITEM-53
+AU  - Karlan, Dean
+AU  - List, John A
+TI  - Does Price Matter in Charitable Giving? Evidence from a Large-Scale Natural Field Experiment
+JO  - American Economic Review
+PY  - 2007
+VL  - 97
+IS  - 5
+DO  - 10.1257/aer.97.5.1774
+SN  - 0002-8282
+SP  - 1774
+EP  - 1793
+UR  - https://doi.org/10.1257/aer.97.5.1774
+ER  - 
+
+TY  - ELEC
+ID  - ITEM-54
+AU  - rsm-kvootla
+TI  - Karlan and List donation data, replication copy (karlan_list_2007.dta)
+T2  - GitHub
+Y2  - 2026/12/27
+UR  - https://github.com/rsm-kvootla/ABTest-DonationStrategy-KarlanList
+ER  - 
+
+TY  - JOUR
+ID  - ITEM-55
+AU  - Schader, Lindsey
+AU  - Song, Weishan
+AU  - Kempker, Russell
+AU  - Benkeser, David
+TI  - Don’t Let Your Analysis Go to Seed: On the Impact of Random Seed on Machine Learning-based Causal Inference
+JO  - Epidemiology
+PY  - 2024
+VL  - 35
+IS  - 6
+DO  - 10.1097/ede.0000000000001782
+SN  - 1044-3983
+SP  - 764
+EP  - 778
+UR  - https://doi.org/10.1097/ede.0000000000001782
+ER  - 
